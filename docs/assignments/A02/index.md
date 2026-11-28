@@ -22,6 +22,8 @@
 * I then created a CAD model of my truss system in SolidWorks by modeling the pins and truss separately and then together in an assembly. I used the dimensions that I calculated throughout this assignment to create the trusses together and then added in the pins as one full assembly. I also assigned the designated material to each part in order to get a more accurate weight number. The weight that I predicted deferred slightly from what was noted in mass properties in CAD but the predicted weight was a good estimation to the weight of the actual truss.
 <img width="2092" height="848" alt="image" src="https://github.com/user-attachments/assets/8e516522-3e7e-4f94-bb64-f0c4dd73b8b1" />
 <img width="1592" height="818" alt="image" src="https://github.com/user-attachments/assets/c334bcfe-a482-446c-9f22-03be8ba3003d" />
+[Pin CAD File](Pin-A2.SLDPRT)
+
 
 
 
