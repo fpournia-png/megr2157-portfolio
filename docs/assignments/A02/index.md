@@ -23,9 +23,12 @@
 <img width="2092" height="848" alt="image" src="https://github.com/user-attachments/assets/8e516522-3e7e-4f94-bb64-f0c4dd73b8b1" />
 <img width="1592" height="818" alt="image" src="https://github.com/user-attachments/assets/c334bcfe-a482-446c-9f22-03be8ba3003d" />
 [Pin CAD File](Pin-A2.SLDPRT)
-
+[Truss CAD File](Truss-A2.SLDPRT) 
 
 
 
 ## Communicate
+### Lessons Learned 
+* I learned many throughout the designing of the truss system in this assignment. I learned how to CAD a truss system and assign a material in order to get a measurement of it's weight. I also learned how to hand calculate weight through cross sectional area of a material and it's density. I also learned how to calculate the cross sectional area of a truss by using the stress equation, the yield strength, and the largest force experienced by the truss. I also was learned how to calculate the cross sectional area of the pin using a single shear system and identify what those forces are that are acting on the pin. 
+* I spent 6 hours on this assignment. 
 
