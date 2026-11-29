@@ -1,4 +1,4 @@
-# A3 – [Parametric and FEA] 
+# A3 – Parametric and FEA
 
 ## Objective
 * In this assignment I designed a bar using parametric modeling and the deflection equation and validated this design with finite element analysis. The main objectives of this assignment including using axial deflection to design the bars dimensions, and using parametric design to determine the bars length. I also used FEA in this assignment and compared the analysis and math that I did to what the data from the FEA told me. 
