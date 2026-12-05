@@ -21,6 +21,6 @@
 ## Communicate
 ### CAD File
 <img width="1358" height="848" alt="image" src="https://github.com/user-attachments/assets/2e24ea23-f8ed-456e-a1b5-1941422850e0" /> 
-[CAD File](Motor Mount-A4.SLDPRT) 
+[CAD File] (Motor Mount-A4.SLDPRT) 
 
 
