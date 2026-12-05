@@ -16,10 +16,11 @@
  
 ## Decide
 ### Isometric Drawing 
-
-### CAD File
-<img width="1358" height="848" alt="image" src="https://github.com/user-attachments/assets/2e24ea23-f8ed-456e-a1b5-1941422850e0" />
-
+<img width="1632" height="1184" alt="image" src="https://github.com/user-attachments/assets/d0ae9a4c-cfb2-4581-ac38-96e2d04fc79e" />
 
 ## Communicate
+### CAD File
+<img width="1358" height="848" alt="image" src="https://github.com/user-attachments/assets/2e24ea23-f8ed-456e-a1b5-1941422850e0" /> 
+(CAD File) [Motor Mount-A4.SLDPRT]
+
 
