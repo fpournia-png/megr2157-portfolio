@@ -2,7 +2,7 @@
 
 ## Objective
 * In this assignment the goal is to design a motor mount that meets specific specifications. The motor specified is a brushed 24V DC gear motor, this motor is attached to a rigid wall. The mount created must have 2 features one attached to the wall and one where the motor attaches. First each feature is designed yield strength and then a maximum deflection of 0.30 mm, with a safety factor factor of 3 and a chosen material of ether PLA, ABS, or PETG. Throughout the design process free body diagrams and equations for beam calculations are used in order to estimate the dimensions and geometry of the motor mount.
-* <img width="376" height="230" alt="image" src="https://github.com/user-attachments/assets/952130fb-8b99-4081-acc9-50f96b7bab03" />
+ <img width="376" height="230" alt="image" src="https://github.com/user-attachments/assets/952130fb-8b99-4081-acc9-50f96b7bab03" />
 
 ## Analyze
 ### Feature 1 
