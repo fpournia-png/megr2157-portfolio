@@ -40,6 +40,8 @@ The objective of this assignment is to determine the dimensions for a bracket by
 
 ## Communicate
 ### Lessons Learned 
-* g
+* Governing failure mode: For feature E the governing failure mode was stress. The required dimension for stress was 0.053 while for stiffness it was 0.0033, this is a difference of 0.0497. The feature was designed with the dimensions calculated with stress because that is the force that requires a larger dimension.
+* Error propagation: The length of feature C D and E should all be the same as they are situated on the same block. No none of the later features changed the earlier features dimensions because the later dimensions were designed with the earlier already chosen lengths in mind. This allowed the other features to be designed around so there were no changes back and forth.
+* Assumption sensitivity: One assumption I made was that the direct shear is neglected. This would definitely affect my final dimensions because this is another pressure that I would have had to taken into account in my calculations and would have results in larger dimensions. 
 * I spent 8 hours on this assignment. 
 
