@@ -24,7 +24,7 @@
 <img width="764" height="836" alt="image" src="https://github.com/user-attachments/assets/55f7cfc4-69e7-4ca0-83a5-9f82de56ef60" />
 <img width="922" height="912" alt="image" src="https://github.com/user-attachments/assets/ea33dc93-8d07-42ae-8c78-723f06823b6c" />
 
-[CAD File](Bracket#Drawing-A6.SLDPRT)
+[CAD File](Bracket%20Drawing-A6.SLDPRT)
 
 ## Decide
 
