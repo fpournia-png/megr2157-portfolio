@@ -34,7 +34,7 @@
 
 ## Decide
 ### Bracket Drawing 
-[Bracket Drawing]
+[Bracket Drawing](BracketDrawing-A6.SLDDRW)
 
 ## Communicate 
 * One analytical equation that I used to drive a dimension was the stress equation to decide on the length of feature E. The stress equation controlled the length dimension because it required a longer length than the stiffness equation. I typed in the equation in the equation part of SolidWorks and assigned definitions to the variables. I then assigned width and height dimensions of the part on the model giving the equation some constraints to go off of. This allowed SolidWorks to model the rest of the feature based off of the already given constraints.
